@@ -1,0 +1,75 @@
+<html>
+    <body>
+        <h1>Student Registration Form</h1>
+        <p>Please complete all the required fields in the form below.</p>
+     <form>
+        <fieldset>
+        <legend><b>Personal Information</b></legend>
+        <table>
+        <tr><td><label for="fname">First Name:</label>
+        <input id="fname" placeholder="Enter your full name" type="text">
+        <small>(required)</small></td>
+        <td><label for="DOB">Date of birth:</label>
+        <input type="date" placeholder="dd-mm-yyyy">
+        <small>(required)</small></td>
+        </tr>
+        <tr>
+        <td><label for="rollno">Roll Number:</label>
+        <input placeholder="e.g. CS001" type="number">
+        <small>(required)</small></td>
+        <td><label for="phone.no">Phone Number:</label>
+        <input placeholder="10 digit phone number" type="number">
+        <small>(required)</small></td>
+        </tr>
+        <tr>
+        <td><label for="email" placeholder="example@domain.com">Email Address:</label>
+        <input placeholder="example@domain.com" type="text">
+        <small>(required)</small></td>
+        <td><label for="Gender">Gender:</label>
+        <input placeholder="Male/Female/Other">
+        <small>(required)</small></td></tr>
+        </table>
+        </fieldset><br>
+
+        <fieldset>
+            <legend><b>Address Information</b></legend>
+            <table>
+                <tr><td><label for="Address1">Address Line 1:</label>
+                <input type="text" placeholder="House/Flat no."><small>(required)</small></td></tr>
+                <tr><td><label for="Address2">Address Line 2:</label>
+                <input type="text" placeholder="Flat no./House no.">
+                <small>(required)</small></td></tr>
+                <tr><td><label for="City">City Name:</label>
+                <input type="text" placeholder="City name">
+                <small>(required)</small></td>
+                <td><label for="state">State name:</label>
+                <input type="text" placeholder="State">
+                <small>(required)</small></td></tr>
+                <tr><td><label for="pincode">PIN Code:</label>
+                <input type="text" placeholder="6-digit PIN">
+                <small>(required)</small></td></tr>
+            </table>
+        </fieldset><br>
+
+        <fieldset>
+            <legend><b>Additional Information:</b></legend>
+            <table>
+                <tr><td><label for="course">Course:</label>
+                <input type="text" placeholder="Enter your course">
+                <small>(required)</small></td>
+                <td><label for="dept">Department:</label>
+                <input type="text" placeholder="Enter your department"><small>(required)</small></td></tr>
+                <tr><td><label for="password">Password:</label>
+                <input type="password" placeholder="Your password"><small>(required)</small></td>
+                <td><label for="hobbies">Hobbies:</label>
+                <input type="text" placeholder=eg. Reading, Dance, Music, etc.">
+                <small>(optional)</small></td></tr>
+            </table>
+        </fieldset><br>
+
+        <input type="checkbox">I agree to the terms and conditions.<br>
+        <input type="submit"><input type="reset">
+
+    </form>
+    </body>
+</html>
